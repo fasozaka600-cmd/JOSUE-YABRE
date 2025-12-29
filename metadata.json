@@ -1,0 +1,7 @@
+{
+  "name": "Faso Proprio",
+  "description": "Immobilier premium 100% gratuit au Burkina Faso. Sans commission, sans frais.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
